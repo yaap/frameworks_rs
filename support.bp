@@ -45,7 +45,7 @@ gensrcs {
 
 cc_defaults {
     name: "libRSSupport_defaults",
-    defaults: ["rs_support_defaults"],
+    defaults: ["rs_support_defaults", "no_bti"],
     srcs: [
         "rsAllocation.cpp",
         "rsApiAllocation.cpp",
